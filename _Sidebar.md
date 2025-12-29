@@ -6,4 +6,4 @@ Username: "ur username in simulator"
 [Wiki homescreen](https://github.com/alaricholt677/alaricholt677.github.io/)
 ---
 [Win12 simulator](https://alaricholt677.github.io/)
-[Project page](github.com/alaricholt677/alaricholt677.github.io)
+[Project page](https://github.com/alaricholt677/alaricholt677.github.io)
