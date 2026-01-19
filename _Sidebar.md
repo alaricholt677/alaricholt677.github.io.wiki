@@ -3,7 +3,7 @@
 Username: "ur username in simulator"
 # Navigation
 
-[Wiki homescreen](https://github.com/alaricholt677/alaricholt677.github.io/)
+[Wiki homescreen](https://github.com/alaricholt677/alaricholt677.github.io/wiki)
 ---
 [Win12 simulator](https://alaricholt677.github.io/)
 [Project page](https://github.com/alaricholt677/alaricholt677.github.io)
