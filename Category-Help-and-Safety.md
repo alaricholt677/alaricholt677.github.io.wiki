@@ -13,3 +13,9 @@ Use this category for security guidance, issue reporting, and safe token handlin
 - Use fine-grained permissions where possible.
 - Do not commit tokens or place them in a URL.
 - Download executable files only from official project locations.
+
+## Additional help
+
+- [Getting started](Getting-Started)
+- [Frequently asked questions](FAQ)
+- [Contributing](Contributing)

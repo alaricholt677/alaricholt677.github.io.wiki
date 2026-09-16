@@ -13,3 +13,9 @@ Use this category to understand the repository as a whole, how it developed, and
 1. Start with the project overview.
 2. Read the development history.
 3. Use the repository map when looking for a specific feature or folder.
+
+## Additional guides
+
+- [Architecture](Architecture)
+- [Roadmap](Roadmap)
+- [Glossary](Glossary)

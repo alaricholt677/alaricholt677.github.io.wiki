@@ -4,43 +4,51 @@
 
 **Username:** ur username in simulator
 
-# Navigation
+# Wiki Navigation
 
-- [Wiki homescreen](Home)
+- [🏠 Home](Home)
+- [🚀 Getting started](Getting-Started)
 
-## Project
+## 📖 Project
 
-- [Project category](Category-Project)
-  - [Project overview](Project-Overview)
-  - [Development history](Development-History)
-  - [Repository map](Repository-Map)
+- [Category home](Category-Project)
+- [Project overview](Project-Overview)
+- [Architecture](Architecture)
+- [Development history](Development-History)
+- [Repository map](Repository-Map)
+- [Roadmap](Roadmap)
+- [Glossary](Glossary)
 
-## Simulators and Games
+## 🖥️ Simulators and Games
 
-- [Simulators category](Category-Simulators)
-  - [Win12 Simulator](Win12-Simulator)
-  - [Voxel IRL Simulator](Voxel-IRL-Simulator)
-  - [Controls and commands](Controls-and-Commands)
+- [Category home](Category-Simulators)
+- [Win12 Simulator](Win12-Simulator)
+- [Voxel IRL Simulator](Voxel-IRL-Simulator)
+- [Controls and commands](Controls-and-Commands)
 
-## Repository Tools
+## 🗃️ Repository Tools
 
-- [Repository tools category](Category-Repository-Tools)
-  - [RepoArchive](RepoArchive)
-  - [RepoWayback](RepoWayback)
+- [Category home](Category-Repository-Tools)
+- [RepoArchive](RepoArchive)
+- [RepoWayback](RepoWayback)
 
-## Tools and Packages
+## 🧰 Tools and Packages
 
-- [Tools category](Category-Tools-and-Packages)
-  - [Spudzy projects](Spudzy-Projects)
-  - [Extensions and packages](Extensions-and-Packages)
+- [Category home](Category-Tools-and-Packages)
+- [Spudzy projects](Spudzy-Projects)
+- [Extensions and packages](Extensions-and-Packages)
 
-## Help and Safety
+## 🤝 Help and Safety
 
-- [Help category](Category-Help-and-Safety)
-  - [Security](Security)
-  - [Issues](https://github.com/alaricholt677/alaricholt677.github.io/issues)
+- [Category home](Category-Help-and-Safety)
+- [Frequently asked questions](FAQ)
+- [Contributing](Contributing)
+- [Security](Security)
+- [Issues](https://github.com/alaricholt677/alaricholt677.github.io/issues)
 
 ---
 
-- [Launch Win12](https://alaricholt677.github.io/)
-- [Project repository](https://github.com/alaricholt677/alaricholt677.github.io)
+- [🌐 Launch Win12](https://alaricholt677.github.io/)
+- [🌌 Open RepoArchive](https://alaricholt677.github.io/RepoArchive/)
+- [⏳ Open RepoWayback](https://alaricholt677.github.io/RepoArchive/wayback/)
+- [🐙 Project repository](https://github.com/alaricholt677/alaricholt677.github.io)
