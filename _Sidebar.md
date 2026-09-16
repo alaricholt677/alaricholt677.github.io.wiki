@@ -7,20 +7,40 @@
 # Navigation
 
 - [Wiki homescreen](Home)
-- [Project overview](Project-Overview)
-- [Win12 Simulator](Win12-Simulator)
-- [Voxel IRL Simulator](Voxel-IRL-Simulator)
-- [RepoArchive](RepoArchive)
-- [RepoWayback](RepoWayback)
-- [Spudzy projects](Spudzy-Projects)
-- [Extensions and packages](Extensions-and-Packages)
-- [Repository map](Repository-Map)
-- [Development history](Development-History)
-- [Controls and commands](Controls-and-Commands)
-- [Security](Security)
+
+## Project
+
+- [Project category](Category-Project)
+  - [Project overview](Project-Overview)
+  - [Development history](Development-History)
+  - [Repository map](Repository-Map)
+
+## Simulators and Games
+
+- [Simulators category](Category-Simulators)
+  - [Win12 Simulator](Win12-Simulator)
+  - [Voxel IRL Simulator](Voxel-IRL-Simulator)
+  - [Controls and commands](Controls-and-Commands)
+
+## Repository Tools
+
+- [Repository tools category](Category-Repository-Tools)
+  - [RepoArchive](RepoArchive)
+  - [RepoWayback](RepoWayback)
+
+## Tools and Packages
+
+- [Tools category](Category-Tools-and-Packages)
+  - [Spudzy projects](Spudzy-Projects)
+  - [Extensions and packages](Extensions-and-Packages)
+
+## Help and Safety
+
+- [Help category](Category-Help-and-Safety)
+  - [Security](Security)
+  - [Issues](https://github.com/alaricholt677/alaricholt677.github.io/issues)
 
 ---
 
-- [Issues](https://github.com/alaricholt677/alaricholt677.github.io/issues)
-- [Win12 Simulator](https://alaricholt677.github.io/)
-- [Project page](https://github.com/alaricholt677/alaricholt677.github.io)
+- [Launch Win12](https://alaricholt677.github.io/)
+- [Project repository](https://github.com/alaricholt677/alaricholt677.github.io)
